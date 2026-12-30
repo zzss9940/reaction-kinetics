@@ -34,7 +34,7 @@ def demo_order(n_true=2, k=0.1, A0=1.0):
 
 
 def main():
-    plt.rcParams['font.sans-serif'] = ['Noto Sans CJK TC', 'Microsoft JhengHei',
+    plt.rcParams['font.sans-serif'] = ['Noto Sans CJK TC', 'Noto Sans CJK JP', 'Microsoft JhengHei',
                                        'PingFang TC', 'DejaVu Sans']
     plt.rcParams['axes.unicode_minus'] = False
 

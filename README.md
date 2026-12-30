@@ -151,6 +151,12 @@ python main.py
 
 每個部分也可以單獨執行，例如 `python demo_part2.py`。每個部分會在終端機印出計算結果，並存一張圖（`part1_result.png` 等）。
 
+**不想安裝的話：用 Google Colab 直接在瀏覽器執行**
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/zzss9940/reaction-kinetics/blob/main/run_in_colab.ipynb)
+
+點上面的按鈕，依序按每格的 ▶ 即可。
+
 **用自己的實驗數據判定級數**：
 
 ```python
@@ -224,6 +230,7 @@ reaction-kinetics/
 ├── demo_part3.py      第 3 部分：多反應物
 ├── demo_part4.py      第 4 部分：連續反應 + Arrhenius
 ├── main.py            選單主程式
+├── run_in_colab.ipynb Google Colab 版（瀏覽器直接執行）
 └── requirements.txt
 ```
 

@@ -17,7 +17,7 @@ COLORS = {0: 'tab:blue', 1: 'tab:orange', 2: 'tab:green'}
 
 
 def main():
-    plt.rcParams['font.sans-serif'] = ['Noto Sans CJK TC', 'Microsoft JhengHei',
+    plt.rcParams['font.sans-serif'] = ['Noto Sans CJK TC', 'Noto Sans CJK JP', 'Microsoft JhengHei',
                                        'PingFang TC', 'DejaVu Sans']
     plt.rcParams['axes.unicode_minus'] = False
 
